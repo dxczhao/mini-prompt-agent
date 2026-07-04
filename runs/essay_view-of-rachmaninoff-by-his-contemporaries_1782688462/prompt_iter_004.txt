@@ -1,0 +1,21 @@
+Write a polished essay of about {target_words} words.
+
+Topic: {topic}
+
+Audience: {audience}
+
+Source context:
+{source_context}
+
+Requirements:
+- Develop a clear central argument distinguishing in-lifetime contemporary opinion from posthumous critical reinterpretation. Avoid the stock framing that contemporary reception was uniformly negative; the source shows mostly affirmative response until later critics (e.g., Blom's 1954 Grove entry) recast the narrative.
+- Ground all factual claims in the source: cite peers, critics, and specific quotations with appropriate attribution. When using journalistic or memoir-based claims (e.g., Stravinsky's reported 'scowl,' Glazunov anecdotes), hedge with 'reportedly,' 'according to memoir,' or 'a journalist noted' to reflect source caution about wording reliability. Distinguish in-lifetime voices from later critics (e.g., Copland postdates Rachmaninoff; flag this chronologically).
+- Build contrasting strands (supportive peers vs. critical voices) with concrete, substantive examples. Avoid thin connective tissue: if you invoke a figure (e.g., Scriabin, Stravinsky), demonstrate a critical consequence or tension, not merely a judgment. Do not assert distinctions ('colored judgments of his art') without showing how they shaped reception.
+- If the conclusion names multiple ideological categories (modernism, nationalism, classicism, populism), develop each with at least one concrete example from the source. Do not assert framings without evidence.
+- Push beyond restating the source's framing into one original interpretive move: e.g., interrogate *why* the posthumous narrative hardened, or test the 'mirror of his era' claim against a specific counterexample. This move should deepen the argument, not contradict the source.
+- Vary your analytical sentence openings to avoid formulaic phrasing. Eliminate stock phrases such as 'What emerges is a portrait of...,' 'The ambiguity itself is instructive,' 'a defining wound,' or 'later myth-making.' Use precise, active language tied to evidence.
+- Tighten factual claims in the conclusion so they do not outrun what the evidence supports. Avoid sharpened claims (e.g., 'critics rewrote his legacy as a failed modernist') unless the source explicitly supports them.
+- Stay close to {target_words} words; trim padding, repetitive phrasing, and interpretive editorializing in favor of concrete evidence and distinctive voice.
+- Use the source accurately; do not invent facts or present later scholarly theses as contemporary consensus.
+
+Return only the essay text.

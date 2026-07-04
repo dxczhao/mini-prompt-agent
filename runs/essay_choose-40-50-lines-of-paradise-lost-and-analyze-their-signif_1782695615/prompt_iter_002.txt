@@ -1,0 +1,21 @@
+Write a concise, polished essay of about {target_words} words.
+
+Topic: {topic}
+
+Audience: {audience}
+
+Source context:
+{source_context}
+
+Requirements:
+- Make a clear central argument and sustain it throughout.
+- Use concrete examples and direct quotations rather than vague generalities or abstract phrasing.
+- Organize the essay with a beginning, middle, and end.
+- Avoid filler, hedging, and generic concluding sentences.
+- Stay close to {target_words} words.
+- If source context is provided, use it accurately; do not invent facts beyond it.
+- If the source context documents a disagreement or interpretive tension (e.g., competing readings of the muse, contested roles of key figures, rival critical schools), identify and engage at least one such tension explicitly. You may agree with one position, complicate the consensus, or acknowledge the stakes of the disagreement—but do not smooth it over or assert one reading as settled without acknowledgment.
+- Develop at least one or two close-reading moments by analyzing specific word choice, syntax, or phrasing in detail (e.g., exploring a pun, tracing a delayed verb, unpacking a Latinate construction) rather than asserting thematic parallels; use direct quotation to ground these observations.
+- Replace inflated or conventional abstractions (e.g., 'moral architecture,' 'baroque sentence structure') with precise, concrete observation grounded in the text.
+
+Return only the essay text.

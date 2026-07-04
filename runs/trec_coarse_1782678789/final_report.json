@@ -1,0 +1,18 @@
+{
+  "model": "claude-haiku-4-5",
+  "task": "trec_coarse",
+  "labels": [
+    "ABBR",
+    "DESC",
+    "ENTY",
+    "HUM",
+    "LOC",
+    "NUM"
+  ],
+  "dev_size": 20,
+  "test_size": 50,
+  "best_dev_accuracy": 0.8,
+  "test_accuracy": 0.78,
+  "best_prompt": "Classify the question into exactly one of the allowed labels.\n\nAllowed labels:\n{labels}\n\nLabel definitions:\n- ABBR: asking what an abbreviation stands for\n- DESC: asking for explanation, definition, manner, reason, or what someone did/accomplished (biographical or functional information)\n- ENTY: asking what something is, what something is called, what type/kind/category something belongs to, or the name/type of a thing\n- HUM: asking about a specific person, a group of people, an organization, a company, or a title/role (not just any entity)\n- LOC: asking about places, locations, or geographic areas\n- NUM: asking for counts, dates, sizes, distances, money, or other numerical values\n\nQuestion:\n{input}\n\nReturn only the label name and no other text.",
+  "run_dir": "runs/trec_coarse_1782678789"
+}

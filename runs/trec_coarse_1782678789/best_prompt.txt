@@ -1,0 +1,17 @@
+Classify the question into exactly one of the allowed labels.
+
+Allowed labels:
+{labels}
+
+Label definitions:
+- ABBR: asking what an abbreviation stands for
+- DESC: asking for explanation, definition, manner, reason, or what someone did/accomplished (biographical or functional information)
+- ENTY: asking what something is, what something is called, what type/kind/category something belongs to, or the name/type of a thing
+- HUM: asking about a specific person, a group of people, an organization, a company, or a title/role (not just any entity)
+- LOC: asking about places, locations, or geographic areas
+- NUM: asking for counts, dates, sizes, distances, money, or other numerical values
+
+Question:
+{input}
+
+Return only the label name and no other text.

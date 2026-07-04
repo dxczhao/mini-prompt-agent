@@ -1,0 +1,50 @@
+{"example_id": "test-419", "input_text": "Who was president in 1913 ?", "expected": "HUM", "predicted": "HUM", "raw_output": "HUM", "correct": true}
+{"example_id": "test-459", "input_text": "What is angiotensin ?", "expected": "DESC", "predicted": "ENTY", "raw_output": "ENTY", "correct": false}
+{"example_id": "test-130", "input_text": "How far is a nautical mile ?", "expected": "NUM", "predicted": "NUM", "raw_output": "NUM", "correct": true}
+{"example_id": "test-431", "input_text": "What is the name given to the Tiger at Louisiana State University ?", "expected": "ENTY", "predicted": "ENTY", "raw_output": "ENTY", "correct": true}
+{"example_id": "test-370", "input_text": "What is the atomic weight of silver ?", "expected": "NUM", "predicted": "NUM", "raw_output": "NUM", "correct": true}
+{"example_id": "test-26", "input_text": "What is caffeine ?", "expected": "DESC", "predicted": "ENTY", "raw_output": "ENTY", "correct": false}
+{"example_id": "test-201", "input_text": "What city 's newspaper is called `` The Enquirer '' ?", "expected": "LOC", "predicted": "LOC", "raw_output": "LOC", "correct": true}
+{"example_id": "test-56", "input_text": "When did Elvis Presley die ?", "expected": "NUM", "predicted": "NUM", "raw_output": "NUM", "correct": true}
+{"example_id": "test-366", "input_text": "What color does litmus paper turn when it comes into contact with a strong acid ?", "expected": "ENTY", "predicted": "DESC", "raw_output": "DESC", "correct": false}
+{"example_id": "test-108", "input_text": "When were William Shakespeare 's twins born ?", "expected": "NUM", "predicted": "NUM", "raw_output": "NUM", "correct": true}
+{"example_id": "test-231", "input_text": "What is the name of the leader of Ireland ?", "expected": "HUM", "predicted": "HUM", "raw_output": "HUM", "correct": true}
+{"example_id": "test-326", "input_text": "Why is the sun yellow ?", "expected": "DESC", "predicted": "DESC", "raw_output": "DESC", "correct": true}
+{"example_id": "test-118", "input_text": "What was the last year that the Chicago Cubs won the World Series ?", "expected": "NUM", "predicted": "NUM", "raw_output": "NUM", "correct": true}
+{"example_id": "test-153", "input_text": "When was Algeria colonized ?", "expected": "NUM", "predicted": "NUM", "raw_output": "NUM", "correct": true}
+{"example_id": "test-493", "input_text": "What year did the Titanic start on its journey ?", "expected": "NUM", "predicted": "NUM", "raw_output": "NUM", "correct": true}
+{"example_id": "test-311", "input_text": "Where is the Eiffel Tower ?", "expected": "LOC", "predicted": "LOC", "raw_output": "LOC", "correct": true}
+{"example_id": "test-333", "input_text": "What is the name of William Penn 's ship ?", "expected": "ENTY", "predicted": "ENTY", "raw_output": "ENTY", "correct": true}
+{"example_id": "test-24", "input_text": "What is cholesterol ?", "expected": "DESC", "predicted": "ENTY", "raw_output": "ENTY", "correct": false}
+{"example_id": "test-367", "input_text": "What are the colors of the German flag ?", "expected": "ENTY", "predicted": "ENTY", "raw_output": "ENTY", "correct": true}
+{"example_id": "test-17", "input_text": "Who developed the vaccination against polio ?", "expected": "HUM", "predicted": "HUM", "raw_output": "HUM", "correct": true}
+{"example_id": "test-150", "input_text": "What is another name for vitamin B1 ?", "expected": "ENTY", "predicted": "ENTY", "raw_output": "ENTY", "correct": true}
+{"example_id": "test-295", "input_text": "What is hybridization ?", "expected": "DESC", "predicted": "DESC", "raw_output": "DESC", "correct": true}
+{"example_id": "test-247", "input_text": "What is home equity ?", "expected": "DESC", "predicted": "DESC", "raw_output": "DESC", "correct": true}
+{"example_id": "test-44", "input_text": "What is the proper name for a female walrus ?", "expected": "ENTY", "predicted": "ENTY", "raw_output": "ENTY", "correct": true}
+{"example_id": "test-274", "input_text": "What is peyote ?", "expected": "DESC", "predicted": "ENTY", "raw_output": "ENTY", "correct": false}
+{"example_id": "test-285", "input_text": "What are antacids ?", "expected": "DESC", "predicted": "DESC", "raw_output": "DESC", "correct": true}
+{"example_id": "test-481", "input_text": "What precious stone is a form of pure carbon ?", "expected": "ENTY", "predicted": "ENTY", "raw_output": "ENTY", "correct": true}
+{"example_id": "test-420", "input_text": "When was the first kidney transplant ?", "expected": "NUM", "predicted": "NUM", "raw_output": "NUM", "correct": true}
+{"example_id": "test-164", "input_text": "What is another astronomic term for the Northern Lights ?", "expected": "ENTY", "predicted": "ENTY", "raw_output": "ENTY", "correct": true}
+{"example_id": "test-100", "input_text": "What is neurology ?", "expected": "DESC", "predicted": "DESC", "raw_output": "DESC", "correct": true}
+{"example_id": "test-199", "input_text": "What is pastrami made of ?", "expected": "ENTY", "predicted": "DESC", "raw_output": "DESC", "correct": false}
+{"example_id": "test-196", "input_text": "What currency is used in Algeria ?", "expected": "ENTY", "predicted": "NUM", "raw_output": "NUM", "correct": false}
+{"example_id": "test-405", "input_text": "What city 's newspaper is called `` The Star '' ?", "expected": "LOC", "predicted": "LOC", "raw_output": "LOC", "correct": true}
+{"example_id": "test-62", "input_text": "What river flows between Fargo , North Dakota and Moorhead , Minnesota ?", "expected": "LOC", "predicted": "LOC", "raw_output": "LOC", "correct": true}
+{"example_id": "test-452", "input_text": "What is the active ingredient in baking soda ?", "expected": "ENTY", "predicted": "ENTY", "raw_output": "ENTY", "correct": true}
+{"example_id": "test-436", "input_text": "What is the spirometer test ?", "expected": "DESC", "predicted": "DESC", "raw_output": "DESC", "correct": true}
+{"example_id": "test-415", "input_text": "What are semiconductors ?", "expected": "DESC", "predicted": "ENTY", "raw_output": "ENTY", "correct": false}
+{"example_id": "test-58", "input_text": "Where is Milan ?", "expected": "LOC", "predicted": "LOC", "raw_output": "LOC", "correct": true}
+{"example_id": "test-393", "input_text": "What is the world 's population ?", "expected": "NUM", "predicted": "NUM", "raw_output": "NUM", "correct": true}
+{"example_id": "test-64", "input_text": "What state did the Battle of Bighorn take place in ?", "expected": "LOC", "predicted": "LOC", "raw_output": "LOC", "correct": true}
+{"example_id": "test-492", "input_text": "What 's the easiest way to remove wallpaper ?", "expected": "ENTY", "predicted": "DESC", "raw_output": "DESC", "correct": false}
+{"example_id": "test-98", "input_text": "What are coral reefs ?", "expected": "DESC", "predicted": "ENTY", "raw_output": "ENTY", "correct": false}
+{"example_id": "test-188", "input_text": "Where did Howard Hughes die ?", "expected": "LOC", "predicted": "LOC", "raw_output": "LOC", "correct": true}
+{"example_id": "test-433", "input_text": "Who was the first person to reach the North Pole ?", "expected": "HUM", "predicted": "HUM", "raw_output": "HUM", "correct": true}
+{"example_id": "test-307", "input_text": "What planet has the strongest magnetic field of all the planets ?", "expected": "LOC", "predicted": "ENTY", "raw_output": "ENTY", "correct": false}
+{"example_id": "test-127", "input_text": "During which season do most thunderstorms occur ?", "expected": "NUM", "predicted": "NUM", "raw_output": "NUM", "correct": true}
+{"example_id": "test-404", "input_text": "How long is the Columbia River in miles ?", "expected": "NUM", "predicted": "NUM", "raw_output": "NUM", "correct": true}
+{"example_id": "test-210", "input_text": "What year did the United States abolish the draft ?", "expected": "NUM", "predicted": "NUM", "raw_output": "NUM", "correct": true}
+{"example_id": "test-277", "input_text": "What year did Oklahoma become a state ?", "expected": "NUM", "predicted": "NUM", "raw_output": "NUM", "correct": true}
+{"example_id": "test-256", "input_text": "What is the depth of the Nile river ?", "expected": "NUM", "predicted": "NUM", "raw_output": "NUM", "correct": true}

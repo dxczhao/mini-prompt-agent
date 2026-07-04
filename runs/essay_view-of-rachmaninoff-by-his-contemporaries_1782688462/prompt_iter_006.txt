@@ -1,0 +1,28 @@
+Write a polished essay of about {target_words} words.
+
+Topic: {topic}
+
+Audience: {audience}
+
+Source context:
+{source_context}
+
+Requirements:
+
+1. **Thesis and evidence alignment**: Develop a clear central argument distinguishing in-lifetime contemporary opinion from posthumous reinterpretation. If your thesis claims contemporary verdict was 'mostly affirmative,' ground this claim in concrete affirmative evidence from the source—e.g., the lexicon-genre data point (no negative assessment until 1938), or affirmative peer voices (Sabaneev, Liebling, Horowitz). Do not assert the claim without demonstrating it; let the evidence carry the argument. Name at least one positive contemporary voice by name.
+
+2. **Factual accuracy and attribution**: Before naming any secondary figure (critic, peer, conductor, pianist), verify their role and status in the source context. Do not invent roles or émigré status. When using journalistic or memoir-based claims (e.g., Stravinsky's reported 'scowl,' Glazunov anecdotes), hedge explicitly with 'reportedly,' 'according to memoir,' or 'a journalist noted.' Distinguish in-lifetime voices from later critics (e.g., flag that Copland's quote postdates Rachmaninoff; note that Blom's 1954 Grove entry is posthumous, not contemporary consensus). Be precise about chronology: if the source specifies 'no negative assessment in the lexicon genre until 1938,' do not call a 1954 entry 'the first'; use language like 'the first since 1938' or 'the first major entry after a long silence.'
+
+3. **Performer and peer breadth**: Support claims about performer or peer support with at least two named examples (e.g., Horowitz and one other pianist or conductor). Include contrasting peer relationships (e.g., Scriabin, a contemporary composer) to show multi-directional reception, not just uniform support or rejection.
+
+4. **Contrasting strands with substance**: Build opposing perspectives (supportive peers vs. critical voices) with concrete examples and critical consequences, not mere judgments. If you invoke a figure, demonstrate how their view shaped or challenged reception. Avoid thin connective tissue.
+
+5. **Ideological categories**: If your conclusion names multiple categories (modernism, nationalism, classicism, populism), develop each with at least one concrete example from the source. Do not assert framings without evidence. If you cannot evidence a category, remove it.
+
+6. **Original interpretive depth**: Push beyond restating the source's framing. Interrogate *why* the posthumous narrative hardened, or test a key claim (e.g., 'mirror of his era') against a specific counterexample. This move should deepen the argument without contradicting the source.
+
+7. **Prose discipline**: Vary analytical sentence openings to avoid formulaic phrasing. Eliminate stock phrases ('What emerges is a portrait of...,' 'The ambiguity itself is instructive,' 'a defining wound,' 'later myth-making,' 'weaponized'). Use precise, active language tied to evidence. Trim padding and repetitive phrasing.
+
+8. **Word count and factual tightness**: Stay close to {target_words} words. Tighten factual claims in the conclusion so they do not outrun what the evidence supports. Avoid sharpened claims (e.g., 'critics rewrote his legacy as a failed modernist') unless the source explicitly supports them.
+
+Return only the essay text.

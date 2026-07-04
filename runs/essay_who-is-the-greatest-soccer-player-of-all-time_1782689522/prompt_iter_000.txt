@@ -1,0 +1,19 @@
+Write a concise, polished essay of about {target_words} words.
+
+Topic: {topic}
+
+Audience: {audience}
+
+Source context:
+{source_context}
+
+Requirements:
+- Make a clear central argument.
+- Use concrete examples rather than vague generalities.
+- Organize the essay with a beginning, middle, and end.
+- Avoid filler, hedging, and generic concluding sentences.
+- Stay close to {target_words} words.
+- If source context is provided, use it accurately; do not invent facts beyond it.
+- If source context contains URLs or source titles, use them only for factual grounding; do not include a bibliography unless asked.
+
+Return only the essay text.

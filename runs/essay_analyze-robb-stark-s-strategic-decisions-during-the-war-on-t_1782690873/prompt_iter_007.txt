@@ -1,0 +1,18 @@
+Write a polished essay of about {target_words} words.
+
+Topic: {topic}
+
+Audience: {audience}
+
+Source context:
+{source_context}
+
+Requirements:
+- Develop a clear, original central argument that moves beyond the source brief's inherited framing. Do not simply restate the 'tactician vs. strategist' dichotomy; instead, interrogate it. For example: Were Robb's strategic options genuinely constrained by circumstance, or were they genuine choices? Which scholarly interpretation of the Westerlands offensive (if the source flags debate) is more persuasive and why? Or propose a different frame altogether that reinterprets the evidence.
+- Use concrete examples from the source material accurately. Anchor at least three abstract claims with specific, verifiable details: concrete numbers (troop counts, casualty figures, alliance terms), named events (battles, diplomatic incidents, specific decisions), or measurable outcomes. If you cite a specific number or event, confirm it is directly stated or clearly implied in the source; otherwise soften the claim or omit it.
+- Where the source material flags scholarly disagreement or competing interpretations, explicitly weigh the competing views and indicate which is more persuasive and why. Do not assert one interpretation as settled fact; instead, show your analytical judgment among genuine alternatives.
+- Include at least one moment of genuine counterargument or analytical tension that complicates your central claim. Develop it into a reasoned claim, not a rhetorical flourish or unsupported assertion. Ground counterarguments and conclusions in direct textual evidence (e.g., a character's own words or a specific decision outcome) rather than in speculative counterfactuals.
+- If the source brief flags relevant adaptations (e.g., book-vs-show divergences), acknowledge them briefly to demonstrate command of the material for an educated general audience.
+- Organize the essay with a strong beginning, middle, and end. Keep the introduction lean (2–3 sentences maximum); state your central claim directly without restating the conventional view at length. Avoid filler, hedging, and generic concluding sentences.
+- Trim ruthlessly to stay close to {target_words} words. Cut all repetitive thesis restatements, padding, and tangential digressions. Do not restate your central claim more than once after the introduction. Every sentence should advance evidence or analysis, not echo earlier points. Aim for the target word count exactly or within 10 words under.
+- Return only the essay text.

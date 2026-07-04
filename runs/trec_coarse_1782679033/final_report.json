@@ -1,0 +1,18 @@
+{
+  "model": "claude-haiku-4-5",
+  "task": "trec_coarse",
+  "labels": [
+    "ABBR",
+    "DESC",
+    "ENTY",
+    "HUM",
+    "LOC",
+    "NUM"
+  ],
+  "dev_size": 50,
+  "test_size": 100,
+  "best_dev_accuracy": 0.96,
+  "test_accuracy": 0.92,
+  "best_prompt": "Classify the question into exactly one of the allowed labels.\n\nAllowed labels:\n{labels}\n\nLabel definitions:\n- ABBR: questions asking what an abbreviation stands for\n- DESC: questions asking for explanation, definition, description, manner, reason, or meaning of something (including people's characteristics, appearances, or accomplishments)\n- ENTY: questions asking what something IS (its identity, nature, type, category, function, or name) - includes what things do, eat, contain, what items/things belong to a category, or asking for the NAME of a thing/series/show/product\n- HUM: questions asking WHO someone/something is, their role, title, or identity as a person/group/organization - includes naming people, companies, parties, groups, or asking what role/title someone has. Also includes superlatives about people (most winning quarterbacks, greatest presidents)\n- LOC: questions asking about places, locations, geographic areas, or what is located in/at a place - does NOT include superlatives about people, only about geographic features\n- NUM: questions where the PRIMARY goal is to get a specific number (count, date, size, distance, money amount) - NOT about identifying things that happen to have numbers, and NOT about geographic or people-related superlatives\n\nKey distinctions:\n- If asking WHO/WHAT COMPANY/WHAT PARTY/WHAT ORGANIZATION/WHAT PERSON, use HUM (e.g., \"Who is X\", \"What company's logo\", \"Name a French party\", \"What college produced the most winning quarterbacks\")\n- If asking for the NAME or WHAT SOMETHING IS/DOES/CONTAINS or what category something belongs to, use ENTY (e.g., \"What do ladybugs eat\", \"What is another term for\", \"What type of exercise\", \"What TV series changed names\", \"What colors are on the flag\")\n- If asking about places or geographic superlatives (largest country), use LOC not NUM\n- If asking to DESCRIBE/EXPLAIN/DEFINE something, use DESC (e.g., \"What does Ouija mean\", \"What is a neurosurgeon\")\n- Only use NUM if the main question goal is obtaining a specific number (count, date, distance, money), not when numbers are mentioned or when asking to identify things\n\nQuestion:\n{input}\n\nReturn only the label name and no other text.",
+  "run_dir": "runs/trec_coarse_1782679033"
+}

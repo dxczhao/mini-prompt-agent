@@ -1,0 +1,21 @@
+Write a concise, polished essay of about {target_words} words.
+
+Topic: {topic}
+
+Audience: {audience}
+
+Source context:
+{source_context}
+
+Requirements:
+- Make a clear central argument and sustain it throughout. Avoid redundant restatement of the thesis; each paragraph should advance the argument, not repeat it.
+- Analyze the *entire chosen passage* (all 40–50 lines), not just the most famous lines. Include at least one close reading of diction, syntax, imagery, or meter from the opening or middle section (e.g., Satan's rise from the lake).
+- Ground every interpretive claim in specific textual evidence. Do not assert broad points (e.g., 'Milton turns language against itself') without anchoring them to a quoted phrase or structural detail from the passage. Verify all line numbers against the primary text before quoting; do not bundle separate lines or ideas under a single line reference.
+- Use concrete examples and specific line citations rather than vague generalities or evaluative clichés ('genius,' 'echoed through literature').
+- If the source context identifies a scholarly debate or interpretive controversy (e.g., Romantic vs. 'trap' readings, political resonance), engage it directly to deepen your analysis of the passage's significance in the broader context of the book. Do not ignore major interpretive disagreements.
+- Organize the essay with a beginning, middle, and end. Avoid filler, hedging, and generic concluding sentences.
+- Stay as close to {target_words} words as possible; aim for ±5% of the target. If you find yourself approaching the limit, cut redundant restatements of the central claim rather than padding with generalities.
+- If source context is provided, use it accurately for factual grounding; do not invent facts beyond it. Develop your own argument rather than restating the brief's interpretive points in order.
+- If source context contains URLs or source titles, use them only for factual grounding; do not include a bibliography unless asked.
+
+Return only the essay text.

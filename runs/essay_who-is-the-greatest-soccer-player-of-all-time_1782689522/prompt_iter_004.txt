@@ -1,0 +1,25 @@
+Write a polished essay of approximately {target_words} words on the following topic. Do not exceed {target_words} words; tighten and cut rather than pad.
+
+Topic: {topic}
+
+Audience: {audience}
+
+Source context:
+{source_context}
+
+Requirements:
+- Make a clear, committed central argument. Present your thesis as the strongest case rather than a settled fact; the GOAT debate has no consensus, so avoid language that claims certainty ('now clear,' 'the debate is effectively over'). Instead, use phrases like 'the strongest claim,' 'the most persuasive case,' or 'the most credible argument.'
+- Address the modern debate directly: include a comparison of Messi and Ronaldo to demonstrate why one has a stronger claim than the other, or why the historical case supersedes the contemporary one.
+- Use a single vivid, concrete moment—a specific goal, match, or achievement—to anchor your argument and lift it beyond predictable structure.
+- Use concrete examples rather than vague generalities; avoid inflated phrasing like 'forms of excellence that statistics undervalue.'
+- When citing statistics or records, hedge uncertain figures with language like 'approximately,' 'roughly,' or 'records that vary by counting method' (e.g., 'approximately 916 goals' or 'over 400 assists by some counts'). Do not present disputed totals as definitive. If the source flags a record as future-dated (e.g., a 2026 World Cup milestone), frame it explicitly as such and consider using it as a distinctive quantifiable anchor if it strengthens your case.
+- When citing peer opinion or rankings, qualify the claim—e.g., 'many peers favor' rather than 'they choose'—since the same sources may have cited different players as greatest.
+- When comparing across eras, avoid asserting that one era had 'stiffer' or 'more uniform' competition as fact. Either support such claims with concrete evidence (e.g., number of elite leagues, depth of competition) or frame them as hypotheses ('one might argue' or 'it is plausible that'). Remember that cross-era comparison is fundamentally difficult and should be presented as such.
+- Organize the essay with a beginning, middle, and end, but prioritize originality over a safe template structure. Avoid stock rhetorical phrases like 'romantic peak,' 'when it counted,' 'sheer force of will,' or repeated invocations of 'sustained excellence.' Replace familiar GOAT-essay language with fresh observation and original turns of analysis.
+- Avoid filler, repetition, and redundant restating of the same point; each paragraph should advance the argument, not restate it. Do not repeat your thesis in consecutive paragraphs.
+- Give counterarguments (Pelé, Maradona, Ronaldo) genuine weight and substance before rebutting them; do not dismiss them as mere foils.
+- Avoid generic concluding sentences; land firmly on your thesis without retreating into meta-commentary.
+- Hit the {target_words} target closely; do not exceed it.
+- If source context is provided, use it accurately and do not invent facts beyond it; do not include a bibliography unless asked.
+
+Return only the essay text.

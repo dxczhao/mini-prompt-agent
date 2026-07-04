@@ -1,0 +1,20 @@
+{"example_id": "train-5175", "input_text": "How many miles is it from NY to Austria ?", "expected": "NUM", "predicted": "NUM", "raw_output": "NUM", "correct": true}
+{"example_id": "train-1741", "input_text": "What do chefs call The Master Spice ?", "expected": "ENTY", "predicted": "ABBR", "raw_output": "ABBR", "correct": false}
+{"example_id": "train-3528", "input_text": "Where is Los Vegas ?", "expected": "LOC", "predicted": "LOC", "raw_output": "LOC", "correct": true}
+{"example_id": "train-1313", "input_text": "Describe the Finnish music personality Salonen 's appearance .", "expected": "DESC", "predicted": "DESC", "raw_output": "DESC", "correct": true}
+{"example_id": "train-4028", "input_text": "Who was Sherlock Holmes 's archenemy ?", "expected": "HUM", "predicted": "HUM", "raw_output": "HUM", "correct": true}
+{"example_id": "train-3125", "input_text": "Who was Shakespeare 's Moorish general ?", "expected": "HUM", "predicted": "HUM", "raw_output": "HUM", "correct": true}
+{"example_id": "train-4940", "input_text": "What type of exercise burns the most calories ?", "expected": "ENTY", "predicted": "DESC", "raw_output": "DESC", "correct": false}
+{"example_id": "train-1890", "input_text": "What is a neurosurgeon ?", "expected": "DESC", "predicted": "ENTY", "raw_output": "ENTY", "correct": false}
+{"example_id": "train-1554", "input_text": "What hard-of hearing artist painted Sunflowers ?", "expected": "HUM", "predicted": "HUM", "raw_output": "HUM", "correct": true}
+{"example_id": "train-607", "input_text": "What is the Amish religion ?", "expected": "DESC", "predicted": "DESC", "raw_output": "DESC", "correct": true}
+{"example_id": "train-4439", "input_text": "How tall is the Matterhorn ?", "expected": "NUM", "predicted": "NUM", "raw_output": "NUM", "correct": true}
+{"example_id": "train-96", "input_text": "What company 's logo is a `` W '' in a circle ?", "expected": "HUM", "predicted": "ENTY", "raw_output": "ENTY", "correct": false}
+{"example_id": "train-777", "input_text": "What was the claim to fame of King Camp Gillette ?", "expected": "DESC", "predicted": "HUM", "raw_output": "HUM", "correct": false}
+{"example_id": "train-3277", "input_text": "Name a French fascist party .", "expected": "HUM", "predicted": "ENTY", "raw_output": "ENTY", "correct": false}
+{"example_id": "train-3156", "input_text": "What is the brand name of a chemical used to control ripening ?", "expected": "ENTY", "predicted": "ENTY", "raw_output": "ENTY", "correct": true}
+{"example_id": "train-723", "input_text": "What city was President William McKinley shot in ?", "expected": "LOC", "predicted": "LOC", "raw_output": "LOC", "correct": true}
+{"example_id": "train-1182", "input_text": "What is the origin of blue for boys and pink for girls ?", "expected": "DESC", "predicted": "DESC", "raw_output": "DESC", "correct": true}
+{"example_id": "train-4896", "input_text": "How big is the largest diamond ?", "expected": "NUM", "predicted": "NUM", "raw_output": "NUM", "correct": true}
+{"example_id": "train-2740", "input_text": "What does A&W of root beer fame stand for ?", "expected": "ABBR", "predicted": "ABBR", "raw_output": "ABBR", "correct": true}
+{"example_id": "train-789", "input_text": "What college produced the most winning Super Bowl quarterbacks ?", "expected": "HUM", "predicted": "NUM", "raw_output": "NUM", "correct": false}

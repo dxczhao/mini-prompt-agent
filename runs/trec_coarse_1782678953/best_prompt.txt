@@ -1,0 +1,11 @@
+Classify the question into exactly one of the allowed labels.
+
+Allowed labels:
+{labels}
+
+Use the label descriptions carefully. Some questions ask for a description or definition, while others ask for a location, person, entity, abbreviation, or number.
+
+Question:
+{input}
+
+Return only the label name and no other text.

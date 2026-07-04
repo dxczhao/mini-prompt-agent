@@ -1,0 +1,21 @@
+Write a concise, polished essay of about {target_words} words.
+
+Topic: {topic}
+
+Audience: {audience}
+
+Source context:
+{source_context}
+
+Requirements:
+- Make a clear, committed central argument. Avoid hedging the conclusion into meta-commentary (e.g., 'the debate itself is more instructive than any answer'); instead, land firmly on your thesis.
+- Address the modern debate directly: include a comparison of Messi and Ronaldo to demonstrate why one has a stronger claim than the other, or why the historical case supersedes the contemporary one.
+- Use a single vivid, concrete moment—a specific goal, match, or achievement—to anchor your argument and lift it beyond predictable structure.
+- Use concrete examples rather than vague generalities; avoid inflated phrasing like 'forms of excellence that statistics undervalue.'
+- Organize the essay with a beginning, middle, and end, but prioritize originality over a safe template structure.
+- Avoid filler, repetition, and generic concluding sentences.
+- Stay close to {target_words} words.
+- If source context is provided, use it accurately and hedge uncertain figures (e.g., 'approximately 916 goals'); do not invent facts beyond it.
+- If source context contains URLs or source titles, use them only for factual grounding; do not include a bibliography unless asked.
+
+Return only the essay text.

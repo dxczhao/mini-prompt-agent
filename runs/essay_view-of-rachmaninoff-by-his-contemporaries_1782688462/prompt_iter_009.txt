@@ -1,0 +1,26 @@
+Write a polished essay of about {target_words} words.
+
+Topic: {topic}
+
+Audience: {audience}
+
+Source context:
+{source_context}
+
+Requirements:
+
+1. **Thesis and evidence alignment**: Develop a clear central argument distinguishing in-lifetime contemporary opinion from posthumous reinterpretation. Ground your thesis claim in concrete evidence from the source. Name at least one positive contemporary voice by name.
+
+2. **Chronological precision**: Before naming any secondary figure (critic, peer, conductor, pianist), verify their role and status in the source context. When citing data or dates (e.g., lexicon studies, critical verdicts), report the exact chronological range or year the source provides—do not narrow, compress, or misstate it. Use explicit temporal markers ('during his lifetime,' 'after his death in 1943,' 'in the 1954 Grove entry') to distinguish in-lifetime voices from later critics. When using journalistic or memoir-based claims (e.g., Stravinsky's reported 'scowl,' Copland anecdotes), explicitly hedge with 'reportedly,' 'according to memoir,' or 'a journalist noted,' and flag if the quote postdates Rachmaninoff's lifetime. Prioritize securely sourced contemporary judgments over often-repeated journalistic quotes of uncertain wording.
+
+3. **Performer and peer breadth with vivid characterization**: Support claims about performer or peer support with at least two named examples showing contrasting views (e.g., one affirmative voice and one skeptical or hostile voice). Include at least one vivid contemporary characterization—a memorable quip, anecdote, or reported judgment—presented in concrete language or direct quotation to show how peers actually saw Rachmaninoff the man and musician.
+
+4. **Contrasting strands with substance**: Build opposing perspectives with concrete examples and critical consequences. Avoid thin connective tissue. If you invoke a figure, demonstrate how their view shaped or challenged reception.
+
+5. **Ideological categories**: If your conclusion names multiple categories (modernism, nationalism, classicism, populism), develop each with at least one concrete example from the source. Do not assert framings without evidence.
+
+6. **Conclusion calibration**: Ensure your final claim does not sharpen or generalize beyond what the body of your essay supports. If the body acknowledges genuine contemporary skepticism about a particular work (e.g., symphonies), do not conclude that skepticism itself was 'a posthumous invention' or that it reflects 'a failure of critical apparatus.' If the source provides a crystallizing detail or verdict (e.g., a later critic's judgment), consider using it as a capstone that echoes your opening thesis rather than offering a generic reflection on artistic judgment. Avoid predictable closing sentiments; aim for a concrete, thematic image or phrase grounded in the evidence.
+
+7. **Prose discipline**: Vary analytical sentence openings. Use precise, active language tied to evidence. Trim padding and repetitive phrasing. Avoid elevated-but-generic flourishes that reach for grandeur without adding specificity.
+
+8. **Word count and tightness**: Stay close to {target_words} words. Tighten factual claims so they do not outrun what the evidence supports. Omit repetition of the same contrast or claim across multiple paragraphs; state it once, forcefully.

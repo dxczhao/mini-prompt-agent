@@ -1,0 +1,20 @@
+Write a polished essay of about {target_words} words.
+
+Topic: {topic}
+
+Audience: {audience}
+
+Source context:
+{source_context}
+
+Requirements:
+- Make a clear central argument about how Rachmaninoff's contemporaries actually viewed him, not how later critics reframed him.
+- The source indicates that contemporary reception was largely affirmative; do not overstate the 'rejection' narrative. Distinguish contemporary opinion (peers, performers, critics writing during his lifetime or shortly after) from later reinterpretations (e.g., Blom's 1954 Grove entry, which the source identifies as exceptional rather than consensus).
+- Use concrete examples: peer testimony (supporters and detractors), specific quotations, and attributions grounded in the source. Avoid vague generalities or unsourced claims about 'modernity.'
+- Develop the contrast between supportive peers (Horowitz, etc.) and critical voices as equally substantive strands, not obligatory coverage.
+- Organize with a clear beginning, middle, and end. Avoid filler, hedging, and generic conclusions.
+- Stay close to {target_words} words; trim thin paragraphs.
+- Use the source accurately; do not invent facts or present later scholarly theses (e.g., Mitchell's revisionist argument) as contemporary consensus.
+- If source context contains URLs or source titles, use them only for factual grounding; do not include a bibliography unless asked.
+
+Return only the essay text.

@@ -1,0 +1,21 @@
+Write a polished essay of about {target_words} words.
+
+Topic: {topic}
+
+Audience: {audience}
+
+Source context:
+{source_context}
+
+Requirements:
+- Make a clear central argument about how Rachmaninoff's contemporaries actually viewed him, distinguishing between in-lifetime opinion and posthumous critical reinterpretation (e.g., Blom's 1954 Grove entry).
+- Scope factual claims precisely: if citing negative assessments from a specific source type (e.g., music lexicons), specify that context ('in music lexicons' or 'in journalistic accounts') to avoid overreach.
+- Separate in-lifetime peers and contemporary critics from later voices. If citing a critic or quote that postdates Rachmaninoff's death (e.g., Copland's complaint), clearly distinguish it from in-lifetime reception rather than folding it into contemporary opinion.
+- Use concrete examples from the source: peer testimony (supporters and detractors), specific quotations, and attributions. When citing journalistic quotes or memoir-based claims (e.g., Stravinsky's reported 'scowl,' Glazunov anecdotes), hedge appropriately ('reportedly,' 'according to memoir,' 'a journalist noted') to reflect the source's caution about wording reliability.
+- Develop contrasting strands (supportive peers vs. critical voices) with equal substantive weight and diverse evidence (e.g., Scriabin's uneasy relationship, Karatygin's assessment, Horowitz's support) to avoid repetition and deepen the multi-directional-criticism argument.
+- If the conclusion names multiple ideological strands (modernism, nationalism, classicism, populism), develop each with at least one concrete example from the source. Do not assert framings without evidence.
+- Organize with a clear beginning, middle, and end. Trim stock critical phrasing ('a defining wound,' 'later myth-making') and thin paragraphs in favor of concrete evidence and distinctive voice.
+- Stay close to {target_words} words; trim padding and repetitive phrasing.
+- Use the source accurately; do not invent facts or present later scholarly theses as contemporary consensus.
+
+Return only the essay text.

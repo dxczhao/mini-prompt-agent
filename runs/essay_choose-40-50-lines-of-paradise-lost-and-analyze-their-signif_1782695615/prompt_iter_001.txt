@@ -1,0 +1,21 @@
+Write a concise, polished essay of about {target_words} words.
+
+Topic: {topic}
+
+Audience: {audience}
+
+Source context:
+{source_context}
+
+Requirements:
+- Make a clear central argument.
+- Use concrete examples rather than vague generalities.
+- Organize the essay with a beginning, middle, and end.
+- Avoid filler, hedging, and generic concluding sentences.
+- Stay close to {target_words} words.
+- If source context is provided, use it accurately; do not invent facts beyond it.
+- If source context contains URLs or source titles, use them only for factual grounding; do not include a bibliography unless asked.
+- Where the source context or critical tradition shows documented disagreement (e.g., interpretations of the muse, readings of Satan's role), acknowledge at least one such tension to demonstrate independent judgment rather than adopting consensus without qualification.
+- Develop at least one or two close-reading moments by analyzing specific word choice, syntax, or phrasing in detail (e.g., exploring a pun, tracing a delayed verb, unpacking a Latinate construction) rather than asserting thematic parallels; use direct quotation to ground these observations.
+
+Return only the essay text.

@@ -1,0 +1,17 @@
+Write a polished essay of about {target_words} words.
+
+Topic: {topic}
+
+Audience: {audience}
+
+Source context:
+{source_context}
+
+Requirements:
+- Develop a clear, original central argument that goes beyond the source brief's framing. Offer your own interpretive claim (e.g., which single failure was decisive, whether a key strategic choice was justified, or whether the 'honor vs. strategy' dichotomy is the right frame).
+- Use concrete examples from the source material accurately. Verify all factual details against the source context; do not invent facts or conflate details. If you cite a specific number (troop count, casualty figure, alliance term), confirm it is directly stated or clearly implied in the source; otherwise soften the claim or omit the figure. Anchor at least two abstract claims with concrete examples, specific outcomes, or verified details.
+- Where the source material flags scholarly disagreement or competing interpretations (e.g., about the wisdom of the Westerlands offensive or the assignment of blame for communication failures), explicitly weigh the competing views and indicate which is more persuasive and why. Do not assert one interpretation as settled fact; instead, show your analytical judgment among genuine alternatives.
+- Include at least one moment of genuine counterargument or analytical tension. Develop it into a reasoned claim, not a rhetorical flourish or unsupported assertion.
+- Organize the essay with a strong beginning, middle, and end. Keep the introduction lean (2–3 sentences maximum); state your central claim directly without restating the conventional view at length. Avoid filler, hedging, and generic concluding sentences.
+- Trim ruthlessly to stay close to {target_words} words. Cut padding, repeated thesis restatements, and tangential digressions. Aim for roughly 50–60 words under the current draft if revising.
+- Return only the essay text.

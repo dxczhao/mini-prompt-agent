@@ -1,0 +1,18 @@
+Write a polished essay of approximately {target_words} words (do not exceed 510 words; trim ruthlessly to stay within this range).
+
+Topic: {topic}
+
+Audience: {audience}
+
+Source context:
+{source_context}
+
+Requirements:
+- Develop a clear, original central argument that moves beyond the source brief's inherited framing. Do not simply restate the 'tactician vs. strategist' dichotomy; instead, interrogate it. Treat your central claim as contestable: identify the strongest counterargument to your thesis (e.g., that Robb's marriage or Karstark execution were avoidable choices, not inevitable), concede its force explicitly, and then rebut it with reasoned evidence grounded in the source material, not speculation. This makes your argument earned rather than foregone.
+- Use concrete examples from the source material accurately. Replace abstract restatement of Lannister advantages with specific, verifiable details: deploy at least three concrete anchors from the source brief, such as named troop numbers (spell out figures cleanly—e.g., "5,400 cavalry" rather than "~5,400"), named events (e.g., Battle of the Camps, Moat Cailin garrison, Castamere goldmines), or measured outcomes (e.g., alliance terms, casualty figures). Do not repeat the same advantage (e.g., 'superior wealth and unified command') more than once; each restatement should introduce a new specific detail instead.
+- Where the source material flags scholarly disagreement or competing interpretations (e.g., debate over the Westerlands offensive strategy), explicitly name the competing views, weigh them, and indicate which interpretation is more persuasive and why. Do not assert one interpretation as settled fact. Ensure your evidence directly supports the claim you make about that debate—avoid pivoting to a separate point (e.g., do not cite a communication failure as proof that an invasion strategy was unwise if the debate concerns the invasion itself).
+- Include at least one moment of genuine counterargument that complicates your central claim. Develop it into a reasoned rebuttal grounded in direct textual evidence (e.g., a character's own words, a specific decision outcome, or a named event), not speculative counterfactuals.
+- Acknowledge any source ambiguities or divergences (e.g., book-vs-show variations like Jeyne vs. Talisa) that bear on your interpretation, signaling command of the material.
+- Organize the essay with a strong beginning, middle, and end. Keep the introduction lean (2–3 sentences maximum); state your central claim directly. Avoid filler, hedging, and generic concluding sentences. Do not restate your central claim more than once after the introduction; every sentence should advance evidence or analysis, not echo earlier points. Replace any concluding aphorism or platitude with a concrete, specific final image tied to your unique thesis.
+- Trim ruthlessly to stay within the word target. Cut all repetitive thesis restatements, padding, and tangential digressions. Aim for exactly {target_words} words or within 5 words under.
+- Return only the essay text.

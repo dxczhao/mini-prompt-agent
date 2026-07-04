@@ -1,0 +1,38 @@
+I'll research this topic to build a source brief.I have strong material on Messi, Pelé, and Maradona. The brief is well-supported by these results.
+
+---
+
+# Source Brief: "Who is the greatest soccer player of all time?"
+
+**For: essay writer (~500 words) | Audience: educated general reader**
+
+## Framing note
+The "GOAT" question has no consensus answer; the brief should present it as a genuine, era-spanning debate rather than settle it definitively. Sources disagree, and the chief obstacle is comparing eras.
+
+## Key bullet points
+
+- **The debate is genuinely unsettled, and even FIFA hedged.** In 2000, rather than picking a single winner, FIFA split the Player of the Century award between two artists of the game—Pelé and Maradona. The organization later released a list of the 125 greatest footballers, a far safer option. (Britannica, britannica.com/sports/greatest-mens-football-players)
+
+- **Recent expert ranking favors Messi #1.** According to The Soccer 100, The Athletic's new book ranking football's hundred greatest players, the answer is Messi. But contributor Amy Lawrence cast a dissenting vote: she chose Pelé. The book's official ranking places Maradona second, Pelé third, then Cruyff, Ronaldo, and Di Stefano. (Keenon/Substack interview, keenon.substack.com/p/maradona-pele-or-messi-who-is-the) — *Flag: this is a single book/podcast; treat as one expert opinion, not consensus.*
+
+- **The core methodological problem worth naming.** The list reveals the impossibility of comparing eras. How do we judge players like Alfredo Di Stefano or Ferenc Puskas we've only seen in grainy footage against those, like Messi or Ronaldo, whose every touch has been televised? (The Soccer 100 / Substack)
+
+- **Messi's individual honors are record-setting.** Messi has been awarded throughout his career a total of eight Ballon d'Or awards and three The Best FIFA Men's Player awards, the most for any player. He is also the only player in history to have won the World Cup Golden Ball twice (2014 and 2022). (Wikipedia, en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi; The Week, theweek.com)
+
+- **Messi's career goal/assist totals.** He has scored 916 goals for club and country throughout his professional career and is also the first and only player in history to win five and six European Golden Shoes. Collectively, Messi has won 44 senior trophies. He holds the record for the most goals in La Liga (474) and is the player with the most official recorded assists in football history (414). (Wikipedia) — *Flag: career-goal counts vary by source/method; Britannica says "more than 900."*
+
+- **Current development — Messi broke the all-time World Cup goals record in 2026.** He is the tournament's highest goalscorer with a total of 18 goals, a record he set by scoring a brace against Austria at the 2026 FIFA World Cup. A few days earlier he had equaled Miroslav Klose's record of 16 by scoring a hat trick against Algeria. (Britannica, britannica.com/biography/Lionel-Messi) — *This surpasses both Klose (men's) and, per Fox, Marta's overall record.*
+
+- **The case for Pelé.** Pelé was pivotal in Brazil's dominance from the late 1950s to the '70s, winning the 1958, '62, and '70 World Cups. At just 17 he scored two goals in the '58 final against Sweden. He reportedly scored more than 1,200 career goals and helped popularize the sport globally. He remains the only man ever to win the World Cup three times. (Britannica; AllFootball/Daily Mail, m.allfootballapp.com) — *Flag: Pelé's 1,200+ goal figure includes unofficial/friendly matches and is disputed.*
+
+- **The case for Maradona.** Maradona possessed close control, field vision, and balance. Despite the controversy of his "hand of god" goal, he almost single-handedly led Argentina to World Cup glory in 1986. At club level, he elevated SSC Napoli from underdogs to Serie A champions. Many peers rate him highest: the gods of generations since — Zidane, Ronaldinho, Messi — have all said it: Maradona is the greatest. (Britannica; AllFootball/Daily Mail)
+
+- **The Ronaldo counterpoint (longevity/goals).** Cristiano Ronaldo is the chief rival in the modern debate; he played for Sporting, Manchester United, Real Madrid, Juventus and Al-Nassr, with a trophy collection including five Champions League medals plus league titles in England, Spain and Italy. He won 5 Ballon d'Or awards (2008, 2013, 2014, 2016, 2017). (The Week, theweek.com)
+
+## Suggested angle
+A strong essay acknowledges the impossibility of objective cross-era comparison, then argues that Messi has the strongest *quantifiable* case (8 Ballons d'Or, World Cup, record goals/assists), while Pelé (3 World Cups, global pioneer) and Maradona (peak dominance, peer reverence) embody criteria — pioneering impact and singular peak — that statistics don't capture.
+
+## Reliability flags
+- Goal-total figures (Messi ~916/"900+"; Pelé "1,200+") differ by counting method — present with hedging.
+- The Athletic's #1-Messi ranking is one notable expert source, not a settled verdict.
+- All 2026 World Cup figures are current as of late June 2026 and may change if the tournament is ongoing.

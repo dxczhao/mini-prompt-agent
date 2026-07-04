@@ -1,0 +1,28 @@
+Write a polished essay of exactly {target_words} words (no more than 5% variance).
+
+Topic: {topic}
+
+Audience: {audience}
+
+Source context:
+{source_context}
+
+Requirements:
+
+1. **Thesis and argument**: Make a clear, original central argument and sustain it throughout. Avoid repeating the same claim in both the introduction and conclusion; instead, develop it progressively. If your thesis appears in both opening and closing, consolidate them into a single, stronger statement and use the freed space to deepen analysis.
+
+2. **Evidence and quotation**: Use concrete examples and direct quotations rather than vague generalities. Anchor your analysis in at least one verbatim quotation from the opening 40–50 lines of Paradise Lost (especially 'Of man's first disobedience' or the opening sentence structure); quote directly so the reader sees the textual evidence. Do not paraphrase these lines.
+
+3. **Close reading with precision**: Develop at least one or two close-reading moments by analyzing specific word choice, syntax, or phrasing in detail (e.g., exploring a pun, tracing a delayed verb, unpacking a Latinate construction). When making a syntactic or thematic claim (e.g., 'the syntax mirrors the poem's theme'), either substantiate it with a concrete textual example and line reference, or soften it with a hedge (e.g., 'the syntax may enact,' 'one could argue') to avoid asserting it as self-evident. Do not assert debatable claims as settled.
+
+4. **Engage scholarly disagreement**: If the source context documents a disagreement or interpretive tension (e.g., competing readings of the muse, contested roles of key figures, rival critical schools), identify and engage at least one such tension explicitly. You may agree with one position, complicate the consensus, or acknowledge the stakes of the disagreement—but do not smooth it over or assert one reading as settled without acknowledgment. Show that you have reckoned with the strength of competing views.
+
+5. **Original insight**: Go beyond the study-guide consensus. Identify at least one close-reading observation or interpretive angle that the source context does not explicitly flag, and develop it with textual precision. This might be a fresh observation about word choice, syntax, a overlooked pun, or a complication of a consensus reading.
+
+6. **Organization**: Organize the essay with a clear beginning, middle, and end. Trim padding from introduction and conclusion; each paragraph should advance the argument, not restate it. Consolidate paragraphs that overlap thematically (e.g., blindness and redemption, if both appear) into a single, more focused unit.
+
+7. **Concision and style**: Avoid filler, hedging, and generic concluding sentences. Replace inflated or conventional abstractions (e.g., 'moral architecture,' 'baroque sentence structure') with precise, concrete observation grounded in the text. Stay close to {target_words} words; if you exceed it, cut redundant restatements of your thesis first, then trim inflated abstractions.
+
+8. **Source accuracy**: If source context is provided, use it accurately; do not invent facts beyond it. Do not quote or reference lines outside the 40–50 line passage you are analyzing.
+
+Return only the essay text.
